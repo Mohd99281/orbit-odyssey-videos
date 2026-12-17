@@ -1,0 +1,548 @@
+[
+{
+"id": "A1",
+"t0": 0.0,
+"dur": 2.675,
+"gap": 0.22,
+"text": "He has thirty seconds of fuel left."
+},
+{
+"id": "A2",
+"t0": 2.895,
+"dur": 4.904,
+"gap": 0.22,
+"text": "The runway below him is too short. And it belongs to the wrong country."
+},
+{
+"id": "A3",
+"t0": 8.019,
+"dur": 4.392,
+"gap": 0.35,
+"text": "Behind him: the Soviet Union, and a wife and a small son."
+},
+{
+"id": "A4",
+"t0": 12.761,
+"dur": 3.329,
+"gap": 0.22,
+"text": "Around him: the most feared fighter jet on Earth."
+},
+{
+"id": "A5",
+"t0": 16.31,
+"dur": 5.887,
+"gap": 0.4,
+"text": "In a moment, he will crash through the end of that runway, and step out with a pistol in his hand."
+},
+{
+"id": "A6",
+"t0": 22.597,
+"dur": 6.013,
+"gap": 1.1,
+"text": "And when the West finally looks inside his secret jet... it will find something nobody expected."
+},
+{
+"id": "B1",
+"t0": 29.71,
+"dur": 6.464,
+"gap": 0.22,
+"text": "September sixth, nineteen seventy six. An air base in the far east of the Soviet Union."
+},
+{
+"id": "B2",
+"t0": 36.394,
+"dur": 6.135,
+"gap": 0.22,
+"text": "First Lieutenant Viktor Belenko is twenty nine. This is his real military card."
+},
+{
+"id": "B3",
+"t0": 42.749,
+"dur": 9.157,
+"gap": 0.22,
+"text": "On paper, he is a model officer. He flies the MiG twenty five. A jet so secret, that pilots are not allowed to carry its checklist."
+},
+{
+"id": "B4",
+"t0": 52.126,
+"dur": 2.336,
+"gap": 0.35,
+"text": "But in private, he has had enough."
+},
+{
+"id": "B5",
+"t0": 54.812,
+"dur": 6.921,
+"gap": 0.22,
+"text": "Later, he told investigators about a run down base, broken morale, and a marriage that was ending."
+},
+{
+"id": "B6",
+"t0": 61.953,
+"dur": 7.887,
+"gap": 0.22,
+"text": "This is a secret American slide, made after they questioned him. His unit had lost two of these jets in six months."
+},
+{
+"id": "B7",
+"t0": 70.06,
+"dur": 5.397,
+"gap": 0.8,
+"text": "And the alcohol that cooled the aircraft kept disappearing. Somebody was drinking it."
+},
+{
+"id": "C1",
+"t0": 76.258,
+"dur": 2.996,
+"gap": 0.22,
+"text": "So why did this aircraft matter so much?"
+},
+{
+"id": "C2",
+"t0": 79.473,
+"dur": 2.34,
+"gap": 0.4,
+"text": "Because the West was afraid of it."
+},
+{
+"id": "C3",
+"t0": 82.213,
+"dur": 8.678,
+"gap": 0.22,
+"text": "In nineteen seventy one, one was tracked over the Middle East, at more than three times the speed of sound. Fighters could not catch it."
+},
+{
+"id": "C4",
+"t0": 91.111,
+"dur": 10.446,
+"gap": 0.22,
+"text": "In spy photos, analysts saw giant wings, and air intakes the size of small cars. They feared a super fighter, light, agile, and years ahead."
+},
+{
+"id": "C5",
+"t0": 101.777,
+"dur": 3.805,
+"gap": 0.22,
+"text": "America shaped a new jet to beat it. The F fifteen."
+},
+{
+"id": "C6",
+"t0": 105.803,
+"dur": 4.353,
+"gap": 0.5,
+"text": "But nobody in the West had ever touched a MiG twenty five."
+},
+{
+"id": "C7",
+"t0": 110.655,
+"dur": 1.323,
+"gap": 0.9,
+"text": "Until today."
+},
+{
+"id": "D1",
+"t0": 112.878,
+"dur": 6.028,
+"gap": 0.22,
+"text": "Twelve fifty in the afternoon. Belenko takes off on a training flight, with full tanks."
+},
+{
+"id": "D2",
+"t0": 119.126,
+"dur": 3.402,
+"gap": 0.5,
+"text": "At first, he follows the plan. Then... he drops."
+},
+{
+"id": "D3",
+"t0": 123.028,
+"dur": 6.385,
+"gap": 0.22,
+"text": "Down, through the cloud. Down, to about a hundred feet above the sea, where radar cannot see him."
+},
+{
+"id": "D4",
+"t0": 129.633,
+"dur": 3.897,
+"gap": 0.4,
+"text": "But flying that low burns fuel at a terrifying rate."
+},
+{
+"id": "D5",
+"t0": 133.929,
+"dur": 8.13,
+"gap": 0.22,
+"text": "His plan is simple. Reach Japan. Climb, let them see him, and be escorted to a military base called Chitose."
+},
+{
+"id": "D6",
+"t0": 142.279,
+"dur": 4.651,
+"gap": 0.22,
+"text": "And Japan does see him. Two Phantom fighters are sent up to meet him."
+},
+{
+"id": "D7",
+"t0": 147.15,
+"dur": 1.475,
+"gap": 0.7,
+"text": "Then he vanishes."
+},
+{
+"id": "D8",
+"t0": 149.325,
+"dur": 6.869,
+"gap": 0.22,
+"text": "Cloud hides him from their eyes. Their radar cannot look down. And his radio is on the wrong frequency."
+},
+{
+"id": "D9",
+"t0": 156.414,
+"dur": 5.546,
+"gap": 0.5,
+"text": "Nobody is coming to guide him. His map shows one airfield. And he cannot find it."
+},
+{
+"id": "D10",
+"t0": 162.46,
+"dur": 1.83,
+"gap": 0.8,
+"text": "The needle keeps falling."
+},
+{
+"id": "D11",
+"t0": 165.09,
+"dur": 4.394,
+"gap": 0.22,
+"text": "Then, through a gap in the cloud: a city. A bay. A runway."
+},
+{
+"id": "D12",
+"t0": 169.704,
+"dur": 4.701,
+"gap": 0.6,
+"text": "It is not Chitose. It is Hakodate. A civilian airport."
+},
+{
+"id": "E1",
+"t0": 175.005,
+"dur": 8.492,
+"gap": 0.22,
+"text": "He circles. He cannot talk to the tower. And by several accounts, an airliner is taking off, right in his path. He misses it."
+},
+{
+"id": "E2",
+"t0": 183.717,
+"dur": 1.408,
+"gap": 0.5,
+"text": "Then, he commits."
+},
+{
+"id": "E3",
+"t0": 185.625,
+"dur": 5.884,
+"gap": 0.22,
+"text": "The jet slams down far too fast. The parachute opens. A front tyre explodes."
+},
+{
+"id": "E4",
+"t0": 191.729,
+"dur": 2.56,
+"gap": 0.6,
+"text": "The runway ends. The jet does not."
+},
+{
+"id": "E5",
+"t0": 194.889,
+"dur": 5.995,
+"gap": 0.22,
+"text": "It tears through the grass for two hundred and forty metres, and stops just short of an antenna."
+},
+{
+"id": "E6",
+"t0": 201.104,
+"dur": 3.441,
+"gap": 0.8,
+"text": "Thirty seconds of fuel. That is all that was left."
+},
+{
+"id": "E7",
+"t0": 205.345,
+"dur": 9.195,
+"gap": 0.22,
+"text": "These are the real photographs, from a secret intelligence report. Jet number thirty one, sitting in the grass of a Japanese airport."
+},
+{
+"id": "E8",
+"t0": 214.76,
+"dur": 7.186,
+"gap": 0.5,
+"text": "People walk closer. Somebody raises a camera. Belenko climbs out, and fires his pistol into the air."
+},
+{
+"id": "E9",
+"t0": 222.446,
+"dur": 3.77,
+"gap": 1.0,
+"text": "Then he says what he came to say. He wants to go to America."
+},
+{
+"id": "F1",
+"t0": 227.216,
+"dur": 3.587,
+"gap": 0.22,
+"text": "Now this quiet airport is a Cold War front line."
+},
+{
+"id": "F2",
+"t0": 231.023,
+"dur": 10.603,
+"gap": 0.22,
+"text": "Japan fears that Moscow will come and take the jet back. Two hundred soldiers arrive, with tanks and anti aircraft guns. Fighters patrol day and night."
+},
+{
+"id": "F3",
+"t0": 241.846,
+"dur": 3.78,
+"gap": 0.4,
+"text": "Moscow says he was lost. Then, it says he was drugged."
+},
+{
+"id": "F4",
+"t0": 246.026,
+"dur": 3.225,
+"gap": 0.4,
+"text": "And then, a telegram reaches the White House."
+},
+{
+"id": "F5",
+"t0": 249.651,
+"dur": 3.07,
+"gap": 0.22,
+"text": "It is signed by his mother, and by his wife."
+},
+{
+"id": "F6",
+"t0": 252.94,
+"dur": 5.975,
+"gap": 0.5,
+"text": "For us, they write, this is a great misfortune. They beg the President to help bring him home."
+},
+{
+"id": "F7",
+"t0": 259.415,
+"dur": 7.058,
+"gap": 0.7,
+"text": "His staff believe it is genuine. And one of them adds a cold line. If all else fails, try the heartstrings."
+},
+{
+"id": "F8",
+"t0": 267.173,
+"dur": 5.428,
+"gap": 0.22,
+"text": "Belenko meets a Soviet official, face to face. He refuses to go back."
+},
+{
+"id": "F9",
+"t0": 272.822,
+"dur": 4.244,
+"gap": 0.22,
+"text": "President Ford gives him asylum, and he flies to America."
+},
+{
+"id": "F10",
+"t0": 277.286,
+"dur": 4.429,
+"gap": 0.9,
+"text": "But the jet is still in Japan. And everybody wants to look inside."
+},
+{
+"id": "G1",
+"t0": 282.615,
+"dur": 5.696,
+"gap": 0.4,
+"text": "If you like true stories like this one, subscribe. Because this is where it gets strange."
+},
+{
+"id": "G2",
+"t0": 288.711,
+"dur": 7.396,
+"gap": 0.22,
+"text": "An American C five, one of the biggest aircraft in the world, carries the jet to an air base near Tokyo."
+},
+{
+"id": "G3",
+"t0": 296.327,
+"dur": 6.967,
+"gap": 0.22,
+"text": "What you are seeing now was stamped, secret. Engineers, crawling over the aircraft the West had feared for years."
+},
+{
+"id": "G4",
+"t0": 303.514,
+"dur": 4.527,
+"gap": 0.5,
+"text": "They expect the future. Exotic metal. Advanced electronics."
+},
+{
+"id": "G5",
+"t0": 308.541,
+"dur": 2.428,
+"gap": 0.6,
+"text": "They test the skin with a magnet."
+},
+{
+"id": "G6",
+"t0": 311.569,
+"dur": 0.848,
+"gap": 0.8,
+"text": "Steel."
+},
+{
+"id": "G7",
+"t0": 313.217,
+"dur": 6.268,
+"gap": 0.22,
+"text": "Not a body of light titanium. Mostly welded steel. Far heavier than anyone had guessed."
+},
+{
+"id": "G8",
+"t0": 319.705,
+"dur": 4.574,
+"gap": 0.22,
+"text": "They look at the wings. Round headed rivets, sticking out into the wind."
+},
+{
+"id": "G9",
+"t0": 324.499,
+"dur": 6.789,
+"gap": 0.22,
+"text": "They open the radar. And the report says: standard tube type. No evidence of miniaturization."
+},
+{
+"id": "G10",
+"t0": 331.509,
+"dur": 6.102,
+"gap": 0.5,
+"text": "Vacuum tubes. The technology of old radios. In a jet built only months before."
+},
+{
+"id": "G11",
+"t0": 338.111,
+"dur": 9.98,
+"gap": 0.22,
+"text": "And that terrifying speed? The pilot explains it. With missiles, the limit is Mach two point eight. Push harder, and the engines can destroy themselves."
+},
+{
+"id": "G12",
+"t0": 348.311,
+"dur": 7.27,
+"gap": 0.5,
+"text": "It was never a super fighter. It was built for one job. Race up, shoot at a high flying bomber, and go home."
+},
+{
+"id": "G13",
+"t0": 356.081,
+"dur": 6.035,
+"gap": 0.9,
+"text": "The first secret report says it in four words. No surprising technological advancements."
+},
+{
+"id": "H1",
+"t0": 363.016,
+"dur": 2.208,
+"gap": 0.22,
+"text": "But do not laugh at it too quickly."
+},
+{
+"id": "H2",
+"t0": 365.445,
+"dur": 9.807,
+"gap": 0.22,
+"text": "Steel survives the heat of extreme speed. And that old fashioned radar was three to four times more powerful than the Americans had estimated."
+},
+{
+"id": "H3",
+"t0": 375.472,
+"dur": 6.22,
+"gap": 0.5,
+"text": "With simple tools, Soviet engineers had built something brutal, and very, very fast."
+},
+{
+"id": "H4",
+"t0": 382.192,
+"dur": 4.82,
+"gap": 1.0,
+"text": "The monster was real. It was just not the monster the West had imagined."
+},
+{
+"id": "I1",
+"t0": 388.012,
+"dur": 4.333,
+"gap": 0.4,
+"text": "Moscow wants its jet back. And Japan agrees. In pieces."
+},
+{
+"id": "I2",
+"t0": 392.745,
+"dur": 3.759,
+"gap": 0.22,
+"text": "In November, it goes home by ship, packed in crates."
+},
+{
+"id": "I3",
+"t0": 396.723,
+"dur": 11.803,
+"gap": 0.6,
+"text": "Japan adds a bill. Forty thousand dollars, for the damaged airport, and the shipping. Moscow answers with a bill for millions. As far as anyone knows, neither was ever paid."
+},
+{
+"id": "I4",
+"t0": 409.126,
+"dur": 8.297,
+"gap": 0.22,
+"text": "And the pilot? He became an American citizen, by an act of Congress. He had two more sons, and almost never gave interviews."
+},
+{
+"id": "I5",
+"t0": 417.643,
+"dur": 6.555,
+"gap": 0.6,
+"text": "He liked to say that he never stole the plane. I just changed my flight plans, slightly, in the air."
+},
+{
+"id": "I6",
+"t0": 424.798,
+"dur": 5.464,
+"gap": 1.0,
+"text": "Viktor Belenko died in Illinois, in twenty twenty three. He was seventy six."
+},
+{
+"id": "J1",
+"t0": 431.263,
+"dur": 7.695,
+"gap": 0.22,
+"text": "One flight changed more than one life. Japan rebuilt its air defences, because a single jet had slipped through."
+},
+{
+"id": "J2",
+"t0": 439.177,
+"dur": 7.352,
+"gap": 0.5,
+"text": "And the F fifteen, the fighter shaped by fear of the MiG twenty five, is still flying, half a century later."
+},
+{
+"id": "J3",
+"t0": 447.029,
+"dur": 3.481,
+"gap": 0.4,
+"text": "The West had spent years preparing to fight a ghost."
+},
+{
+"id": "J4",
+"t0": 450.91,
+"dur": 5.525,
+"gap": 1.6,
+"text": "It learned the truth, because one man, with thirty seconds of fuel left, found a runway."
+}
+]

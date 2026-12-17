@@ -1,0 +1,78 @@
+A1|Le quedan treinta segundos de combustible.
+A2|La pista que tiene debajo es demasiado corta. Y está en el país equivocado.
+A3|Detrás de él: la Unión Soviética, una esposa y un hijo pequeño.
+A4|A su alrededor: el caza más temido del mundo.
+A5|En un momento se saldrá del final de esa pista y bajará con una pistola en la mano.
+A6|Y cuando Occidente por fin mire dentro de su avión secreto... encontrará algo que nadie esperaba.
+B1|Seis de septiembre de 1976. Una base aérea en el extremo oriente de la Unión Soviética.
+B2|El teniente Viktor Belenko tiene veintinueve años. Esta es su verdadera credencial militar.
+B3|Sobre el papel, es un oficial modelo. Pilota el MiG-25. Un avión tan secreto que los pilotos no pueden llevar su lista de comprobación.
+B4|Pero en privado, ya ha tenido suficiente.
+B5|Más tarde habló a los investigadores de una base deteriorada, la moral por los suelos y un matrimonio que se acababa.
+B6|Esta es una diapositiva secreta estadounidense, hecha después de interrogarlo. Su unidad había perdido dos de estos aviones en seis meses.
+B7|Y el alcohol que enfriaba los aviones no dejaba de desaparecer. Alguien se lo bebía.
+C1|¿Por qué importaba tanto este avión?
+C2|Porque Occidente le tenía miedo.
+C3|En 1971 se detectó uno sobre Oriente Medio a más de tres veces la velocidad del sonido. Los cazas no pudieron alcanzarlo.
+C4|En las fotos espía, los analistas vieron alas gigantes y tomas de aire del tamaño de coches pequeños. Temían un supercaza ligero, ágil y adelantado a su tiempo.
+C5|Estados Unidos diseñó un avión nuevo para vencerlo. El F-15.
+C6|Pero nadie en Occidente había tocado jamás un MiG-25.
+C7|Hasta hoy.
+D1|Doce y cincuenta del mediodía. Belenko despega en un vuelo de entrenamiento con los tanques llenos.
+D2|Al principio sigue el plan. Entonces... desciende.
+D3|Abajo, a través de las nubes. Hasta unos treinta metros sobre el mar, donde el radar no puede verlo.
+D4|Pero volar tan bajo quema combustible a un ritmo aterrador.
+D5|Su plan es sencillo. Llegar a Japón. Subir, dejarse ver y ser escoltado a una base militar llamada Chitose.
+D6|Y Japón lo ve. Dos cazas Phantom despegan a su encuentro.
+D7|Entonces desaparece.
+D8|Las nubes lo ocultan. Sus radares no pueden mirar hacia abajo. Y su radio está en la frecuencia equivocada.
+D9|Nadie vendrá a guiarlo. Su mapa muestra un solo aeródromo. Y no logra encontrarlo.
+D10|La aguja sigue bajando.
+D11|Entonces, por un hueco entre las nubes: una ciudad. Una bahía. Una pista.
+D12|No es Chitose. Es Hakodate. Un aeropuerto civil.
+E1|Da vueltas. No puede hablar con la torre. Y según varios relatos, un avión de pasajeros despega justo en su camino. Lo esquiva.
+E2|Entonces se decide.
+E3|El avión golpea la pista demasiado rápido. Se abre el paracaídas. Revienta un neumático delantero.
+E4|La pista se acaba. El avión no se detiene.
+E5|Atraviesa la hierba durante doscientos cuarenta metros y se detiene justo antes de una antena.
+E6|Treinta segundos de combustible. Es todo lo que quedaba.
+E7|Estas son las fotografías reales, de un informe de inteligencia secreto. El avión número 31, sobre la hierba de un aeropuerto japonés.
+E8|La gente se acerca. Alguien levanta una cámara. Belenko sale y dispara su pistola al aire.
+E9|Luego dice lo que vino a decir. Quiere ir a Estados Unidos.
+F1|Ahora este tranquilo aeropuerto es un frente de la Guerra Fría.
+F2|Japón teme que Moscú venga a recuperar el avión. Llegan doscientos soldados, con tanques y cañones antiaéreos. Los cazas patrullan día y noche.
+F3|Moscú dice que se perdió. Luego dice que lo drogaron.
+F4|Y entonces, un telegrama llega a la Casa Blanca.
+F5|Lo firman su madre y su esposa.
+F6|Para nosotras, escriben, es una gran desgracia. Suplican al presidente que ayude a traerlo a casa.
+F7|Su equipo cree que es auténtico. Y uno de ellos añade una línea fría: si todo lo demás falla, prueben con el corazón.
+F8|Belenko se reúne con un funcionario soviético, cara a cara. Se niega a volver.
+F9|El presidente Ford le concede asilo y vuela a Estados Unidos.
+F10|Pero el avión sigue en Japón. Y todos quieren mirar dentro.
+G1|Si te gustan las historias reales como esta, suscríbete. Porque aquí es donde se pone extraña.
+G2|Un C-5 estadounidense, uno de los aviones más grandes del mundo, lleva el caza a una base aérea cerca de Tokio.
+G3|Lo que ves ahora llevaba el sello de secreto. Ingenieros trepando por el avión que Occidente había temido durante años.
+G4|Esperan ver el futuro. Metales exóticos. Electrónica avanzada.
+G5|Prueban el fuselaje con un imán.
+G6|Acero.
+G7|No es un cuerpo de titanio ligero. Es sobre todo acero soldado. Mucho más pesado de lo que nadie imaginaba.
+G8|Miran las alas. Remaches de cabeza redonda que sobresalen contra el viento.
+G9|Abren el radar. Y el informe dice: de válvulas, estándar. Sin indicios de miniaturización.
+G10|Válvulas de vacío. La tecnología de las radios antiguas. En un avión construido solo unos meses antes.
+G11|¿Y esa velocidad aterradora? El piloto la explica. Con misiles, el límite es Mach 2,8. Si se fuerza más, los motores pueden destruirse.
+G12|Nunca fue un supercaza. Se construyó para una sola tarea. Subir rápido, disparar a un bombardero a gran altura y volver a casa.
+G13|El primer informe secreto lo resume en una frase. Ningún avance tecnológico sorprendente.
+H1|Pero no te rías de él tan deprisa.
+H2|El acero resiste el calor de la velocidad extrema. Y ese radar anticuado era de tres a cuatro veces más potente de lo que los estadounidenses habían calculado.
+H3|Con herramientas sencillas, los ingenieros soviéticos habían construido algo brutal y muy, muy rápido.
+H4|El monstruo era real. Solo que no era el monstruo que Occidente había imaginado.
+I1|Moscú quiere recuperar su avión. Y Japón acepta. En piezas.
+I2|En noviembre vuelve a casa en barco, embalado en cajas.
+I3|Japón añade una factura. Cuarenta mil dólares, por los daños al aeropuerto y el envío. Moscú responde con una factura de millones. Que se sepa, ninguna se pagó jamás.
+I4|¿Y el piloto? Se hizo ciudadano estadounidense por una ley del Congreso. Tuvo dos hijos más y casi nunca dio entrevistas.
+I5|Le gustaba decir que nunca robó el avión. "Solo cambié un poco mis planes de vuelo en el aire."
+I6|Viktor Belenko murió en Illinois en 2023. Tenía setenta y seis años.
+J1|Un solo vuelo cambió más de una vida. Japón reconstruyó sus defensas aéreas porque un solo avión se había colado.
+J2|Y el F-15, el caza moldeado por el miedo al MiG-25, sigue volando medio siglo después.
+J3|Occidente había pasado años preparándose para luchar contra un fantasma.
+J4|Supo la verdad porque un hombre, con treinta segundos de combustible, encontró una pista.

@@ -1,0 +1,78 @@
+A1|He has thirty seconds of fuel left.
+A2|The runway below him is too short. And it belongs to the wrong country.
+A3|Behind him: the Soviet Union, and a wife and a small son.|.35
+A4|Around him: the most feared fighter jet on Earth.
+A5|In a moment, he will crash through the end of that runway, and step out with a pistol in his hand.|.4
+A6|And when the West finally looks inside his secret jet... it will find something nobody expected.|1.1
+B1|September sixth, nineteen seventy six. An air base in the far east of the Soviet Union.
+B2|First Lieutenant Viktor Belenko is twenty nine. This is his real military card.
+B3|On paper, he is a model officer. He flies the MiG twenty five. A jet so secret, that pilots are not allowed to carry its checklist.
+B4|But in private, he has had enough.|.35
+B5|Later, he told investigators about a run down base, broken morale, and a marriage that was ending.
+B6|This is a secret American slide, made after they questioned him. His unit had lost two of these jets in six months.
+B7|And the alcohol that cooled the aircraft kept disappearing. Somebody was drinking it.|.8
+C1|So why did this aircraft matter so much?
+C2|Because the West was afraid of it.|.4
+C3|In nineteen seventy one, one was tracked over the Middle East, at more than three times the speed of sound. Fighters could not catch it.
+C4|In spy photos, analysts saw giant wings, and air intakes the size of small cars. They feared a super fighter, light, agile, and years ahead.
+C5|America shaped a new jet to beat it. The F fifteen.
+C6|But nobody in the West had ever touched a MiG twenty five.|.5
+C7|Until today.|.9
+D1|Twelve fifty in the afternoon. Belenko takes off on a training flight, with full tanks.
+D2|At first, he follows the plan. Then... he drops.|.5
+D3|Down, through the cloud. Down, to about a hundred feet above the sea, where radar cannot see him.
+D4|But flying that low burns fuel at a terrifying rate.|.4
+D5|His plan is simple. Reach Japan. Climb, let them see him, and be escorted to a military base called Chitose.
+D6|And Japan does see him. Two Phantom fighters are sent up to meet him.
+D7|Then he vanishes.|.7
+D8|Cloud hides him from their eyes. Their radar cannot look down. And his radio is on the wrong frequency.
+D9|Nobody is coming to guide him. His map shows one airfield. And he cannot find it.|.5
+D10|The needle keeps falling.|.8
+D11|Then, through a gap in the cloud: a city. A bay. A runway.
+D12|It is not Chitose. It is Hakodate. A civilian airport.|.6
+E1|He circles. He cannot talk to the tower. And by several accounts, an airliner is taking off, right in his path. He misses it.
+E2|Then, he commits.|.5
+E3|The jet slams down far too fast. The parachute opens. A front tyre explodes.
+E4|The runway ends. The jet does not.|.6
+E5|It tears through the grass for two hundred and forty metres, and stops just short of an antenna.
+E6|Thirty seconds of fuel. That is all that was left.|.8
+E7|These are the real photographs, from a secret intelligence report. Jet number thirty one, sitting in the grass of a Japanese airport.
+E8|People walk closer. Somebody raises a camera. Belenko climbs out, and fires his pistol into the air.|.5
+E9|Then he says what he came to say. He wants to go to America.|1.0
+F1|Now this quiet airport is a Cold War front line.
+F2|Japan fears that Moscow will come and take the jet back. Two hundred soldiers arrive, with tanks and anti aircraft guns. Fighters patrol day and night.
+F3|Moscow says he was lost. Then, it says he was drugged.|.4
+F4|And then, a telegram reaches the White House.|.4
+F5|It is signed by his mother, and by his wife.
+F6|For us, they write, this is a great misfortune. They beg the President to help bring him home.|.5
+F7|His staff believe it is genuine. And one of them adds a cold line. If all else fails, try the heartstrings.|.7
+F8|Belenko meets a Soviet official, face to face. He refuses to go back.
+F9|President Ford gives him asylum, and he flies to America.
+F10|But the jet is still in Japan. And everybody wants to look inside.|.9
+G1|If you like true stories like this one, subscribe. Because this is where it gets strange.|.4
+G2|An American C five, one of the biggest aircraft in the world, carries the jet to an air base near Tokyo.
+G3|What you are seeing now was stamped, secret. Engineers, crawling over the aircraft the West had feared for years.
+G4|They expect the future. Exotic metal. Advanced electronics.|.5
+G5|They test the skin with a magnet.|.6
+G6|Steel.|.8
+G7|Not a body of light titanium. Mostly welded steel. Far heavier than anyone had guessed.
+G8|They look at the wings. Round headed rivets, sticking out into the wind.
+G9|They open the radar. And the report says: standard tube type. No evidence of miniaturization.
+G10|Vacuum tubes. The technology of old radios. In a jet built only months before.|.5
+G11|And that terrifying speed? The pilot explains it. With missiles, the limit is Mach two point eight. Push harder, and the engines can destroy themselves.
+G12|It was never a super fighter. It was built for one job. Race up, shoot at a high flying bomber, and go home.|.5
+G13|The first secret report says it in four words. No surprising technological advancements.|.9
+H1|But do not laugh at it too quickly.
+H2|Steel survives the heat of extreme speed. And that old fashioned radar was three to four times more powerful than the Americans had estimated.
+H3|With simple tools, Soviet engineers had built something brutal, and very, very fast.|.5
+H4|The monster was real. It was just not the monster the West had imagined.|1.0
+I1|Moscow wants its jet back. And Japan agrees. In pieces.|.4
+I2|In November, it goes home by ship, packed in crates.
+I3|Japan adds a bill. Forty thousand dollars, for the damaged airport, and the shipping. Moscow answers with a bill for millions. As far as anyone knows, neither was ever paid.|.6
+I4|And the pilot? He became an American citizen, by an act of Congress. He had two more sons, and almost never gave interviews.
+I5|He liked to say that he never stole the plane. I just changed my flight plans, slightly, in the air.|.6
+I6|Viktor Belenko died in Illinois, in twenty twenty three. He was seventy six.|1.0
+J1|One flight changed more than one life. Japan rebuilt its air defences, because a single jet had slipped through.
+J2|And the F fifteen, the fighter shaped by fear of the MiG twenty five, is still flying, half a century later.|.5
+J3|The West had spent years preparing to fight a ghost.|.4
+J4|It learned the truth, because one man, with thirty seconds of fuel left, found a runway.|1.6
