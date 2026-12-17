@@ -17,3 +17,10 @@ Run `python3 check_short.py video.mp4 sheet.jpg` on the final file. Every line m
 5. **Captions:** 2 to 5 words at a time, in one fixed place in the lower middle third, never over a face or the main action, never a whole paragraph box. Labels do not repeat the voice.
 6. **One person or one huge thing, in trouble, from frame 1.**
 7. **Details:** correct objects (the White Death used no telescopic sight, so never draw one), clean hands and faces, readable signs.
+8. **Spelling and wording (required, Mo asked for it on Dec 17, 2026): every video and Short must be free of mistakes.**
+   - Before the final render, list every word the viewer will see (captions, labels, numbers, thumbnail, title, description, hashtags, pinned comment) and every spoken line, and proofread them word by word: spelling, grammar, capital letters, punctuation, names, units, dates.
+   - American English, the same everywhere (tire, not tyre; color, not colour; "space-age metal" with a hyphen).
+   - Captions must match the voice. Transcribe the final file and compare it with the script line by line. Fix anything the listener could hear as another word.
+   - Every number is the same in the voice, the captions, the title and the description.
+   - Read the Arabic and Spanish subtitles and descriptions again as a native reader would: natural wording, not word-for-word translation.
+   - Read the words again on real frames of the final video: nothing cut off, covered or misspelled. One mistake means fix and render again, never deliver.
