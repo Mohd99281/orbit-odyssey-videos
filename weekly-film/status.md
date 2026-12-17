@@ -6,6 +6,8 @@
 
 **Spelling and wording (Mo, Dec 17, 2026):** every film, thumbnail, title, description and subtitle file must be free of mistakes. Follow rule 8 in `quality/STANDARD.md` before every delivery.
 
+**Like, Subscribe, Follow (Mo, Dec 17, 2026):** follow rules 9 and 10 in `quality/STANDARD.md`: the YouTube film says like and subscribe, the Facebook film says like and follow, inside the story and never at the end.
+
 ## Reuse
 `2026-12-17-mig25-test/engine/` holds a working film engine: graded stills with camera moves, real aircraft cut out of photos and flown through storm clouds, map with a growing route, radar, fuel gauge, document close-ups with a moving highlighter, dust and rain, narration, sound design without music, captions in three languages, thumbnail.
 - `prep.py` prepares pictures, `eng.py` is the toolkit, `shots.py` the shot list (`python3 shots.py still` previews every shot, `python3 shots.py all` renders, or name single shots), `snd.py` the sound, `tts.py` the voice (Kokoro, bm_george).

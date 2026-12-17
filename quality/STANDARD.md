@@ -24,3 +24,11 @@ Run `python3 check_short.py video.mp4 sheet.jpg` on the final file. Every line m
    - Every number is the same in the voice, the captions, the title and the description.
    - Read the Arabic and Spanish subtitles and descriptions again as a native reader would: natural wording, not word-for-word translation.
    - Read the words again on real frames of the final video: nothing cut off, covered or misspelled. One mistake means fix and render again, never deliver.
+9. **Make more of what people watch longest and like most (Mo, Dec 17, 2026, evening).** Rank the last 28 days on every platform by average watch time, share watched and likes, only for videos with 100+ views, and choose the style of the next video from the top of that list. Re-rank every day; a style stays only while its numbers hold.
+   - Winners on Dec 17: **visual quizzes** (planet quiz 48 s average on YouTube; country shapes 18.4 s and 18 likes on Instagram, 12.2 s on Facebook), **what-if Earth** (No Tilt 45 s, 76% watched, 22 likes, the most on YouTube; Stopped Spinning 36 s), **same start, two choices, who wins** (money Short: 1,549 Instagram views in under 5 hours, 17.5 s of 28 s, lowest skip rate 24%), **one real person in danger** (White Death: 24 reactions, the most on Facebook, 11.1 s). Dams on Facebook: 5,864 views, 12.0 s.
+   - Same style means the same kind of promise, pace and play, with a new subject, new design and a new twist. Never a copy of the old video.
+10. **Like, plus Subscribe or Follow, inside every video (Mo, Dec 17, 2026).**
+   - YouTube: "Hit like, and subscribe". Facebook, Instagram and TikTok: "Hit like, and follow". So make two files of every video: the YouTube file, and a follow file in which the voice, the button and the subtitles say follow. Never post a "subscribe" file on Facebook, Instagram or TikTok.
+   - Place it at 60 to 80% of the video, right after a question is opened and before its answer, at most about 2.5 s, with the two buttons being pressed. **Never at the end:** on the planet quiz 51% were still watching at 85%, and the Subscribe end card cut that to 22%.
+   - Serious history about real deaths: buttons only, quiet, no cheerful voice line.
+   - Save the follow file in this repository as `follow/<YouTube video id or short name>-follow.mp4`, so that the Instagram and TikTok tasks use it.
