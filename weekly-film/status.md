@@ -1,6 +1,8 @@
 # Weekly history film: status
 
-**Done, Dec 16-17, 2026 (test film, made in Mo's chat, not by this task):** "He Landed a Secret Soviet Jet With 30 Seconds of Fuel", the MiG-25 escape, 7 min 38 s. Mo asked for it the same night to test how viewers react to true history films. **Do not make the MiG-25 again.** Choose another subject for Tuesday, Dec 22, 2026. Judge the test from Dec 20 on (views, average view percentage, where people leave, traffic source) and use the result.
+**Done, Dec 16-17, 2026 (test film, made in Mo's chat, not by this task):** "He Landed a Secret Soviet Jet With 30 Seconds of Fuel", the MiG-25 escape, 7 min 38 s. Mo asked for it the same night to test how viewers react to true history films. **Do not make the MiG-25 again.** Live since Dec 17, 2026: YouTube MGcZPs2rqd8 (9 AM ET), Facebook video 1479560626987315 (9:30 AM ET).
+
+**Next film, changed by Mo on Dec 17, 2026:** it is made next week from the lessons of this test. No film on Dec 22. Review on Dec 20 goes into `weekly-film/lessons.md`; work starts Thursday, Dec 24; publish Tuesday, Dec 29, 2026. Choose another subject.
 
 ## Reuse
 `2026-12-17-mig25-test/engine/` holds a working film engine: graded stills with camera moves, real aircraft cut out of photos and flown through storm clouds, map with a growing route, radar, fuel gauge, document close-ups with a moving highlighter, dust and rain, narration, sound design without music, captions in three languages, thumbnail.
